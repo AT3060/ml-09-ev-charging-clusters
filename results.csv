@@ -1,0 +1,34 @@
+part,result,value
+Data,stations,120230.0
+Data,stations with contradicting postcode and coordinates,372.0
+K-means bases,mean distance in km with 5 bases,88.595
+K-means bases,mean distance in km with 10 bases,57.267
+K-means bases,mean distance in km with 20 bases,39.81
+K-means bases,mean distance in km with 40 bases,26.672
+K-means bases,mean distance in km with 80 bases,17.746
+Types,silhouette with 2 clusters,0.457
+Types,silhouette with 5 clusters,0.472
+Hubs,number of hubs (150 m),4234.0
+Hubs,share of stations outside of hubs,0.604
+Semi-supervised,"accuracy, 50 labels, random",0.793
+Semi-supervised,"accuracy, 50 labels, representative",0.848
+Semi-supervised,"accuracy, 50 labels, propagated",0.848
+Semi-supervised,"accuracy, 100 labels, random",0.839
+Semi-supervised,"accuracy, 100 labels, representative",0.897
+Semi-supervised,"accuracy, 100 labels, propagated",0.898
+Semi-supervised,"accuracy, 200 labels, random",0.888
+Semi-supervised,"accuracy, 200 labels, representative",0.925
+Semi-supervised,"accuracy, 200 labels, propagated",0.923
+Anomalies,"ROC AUC, typing error, Gaussian mixture",0.999
+Anomalies,"ROC AUC, typing error, Isolation Forest",0.877
+Anomalies,"ROC AUC, typing error, largest deviation",0.859
+Anomalies,"ROC AUC, wrong type, Gaussian mixture",0.975
+Anomalies,"ROC AUC, wrong type, Isolation Forest",0.826
+Anomalies,"ROC AUC, wrong type, largest deviation",0.733
+Anomalies,"share of errors found, typing error, Gaussian mixture",1.0
+Anomalies,"share of errors found, wrong type, Gaussian mixture",0.525
+Anomalies,"share of errors found, typing error, Isolation Forest",0.008
+Anomalies,"share of errors found, wrong type, Isolation Forest",0.015
+Anomalies,"share of errors found, typing error, two rules",1.0
+Anomalies,"share of errors found, wrong type, two rules",1.0
+Anomalies,real stations that break the rules,260.0
