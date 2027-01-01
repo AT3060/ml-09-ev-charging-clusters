@@ -1,0 +1,9 @@
+# The original register (about 56 MB) is downloaded by the code. Only the small table is in Git.
+data/raw/
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/
